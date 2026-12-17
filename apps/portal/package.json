@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "happy-dom": "^21.0.4",
-    "vite": "^8.3.6",
+    "vite": "^8.3.7",
     "vitest": "^5.1.0"
   }
 }
